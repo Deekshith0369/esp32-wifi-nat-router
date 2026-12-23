@@ -13,6 +13,7 @@ A lightweight Arduino (C++) sketch that turns an **ESP32-WROOM-DA** (or similar 
 - **Board:** ESP32-WROOM-DA Module (2.4 GHz only — 5 GHz hotspots are not supported)
 - **Software:** Arduino IDE with ESP32 board support
 - **Recommended:** External 2.4 GHz antenna for longer distances (e.g., bridging a hotspot from outside to indoors)
+- ![ESP32 NAT Router Setup](setup.jpg)
 
 ## Setup
 1. Open `esp32_nat_router/esp32_nat_router.ino` in Arduino IDE.
