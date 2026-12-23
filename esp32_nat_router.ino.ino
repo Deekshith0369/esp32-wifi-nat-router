@@ -7,12 +7,12 @@
 #include "dhcpserver/dhcpserver.h"
 
 // 1. Your Phone Hotspot Credentials (keep exact spacing)
-const char* STA_SSID = "YOUR WIFI NAME";
-const char* STA_PASS = "YOUR WIFI PASSWORD";
+const char* STA_SSID = "YOUR_HOTSPOT_NAME";
+const char* STA_PASS = "YOUR_HOTSPOT_PASSWORD";
 
 // 2. The New Wi-Fi Network Your ESP32 Will Broadcast
-const char* AP_SSID  = "ESP32_5G_Router";
-const char* AP_PASS  = "12345678";
+const char* AP_SSID  = "ESP32_NAT_Router";
+const char* AP_PASS  = "CHANGE_ME_1234";
 
 bool natEnabled = false;
 unsigned long lastCheck = 0;
